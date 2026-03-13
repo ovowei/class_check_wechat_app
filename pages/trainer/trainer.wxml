@@ -1,0 +1,58 @@
+<view class="container">
+  <!-- 提醒横幅 -->
+  <view class="reminder-banner" wx:if="{{reminderMsg}}" bindtap="dismissReminder">
+    <text>{{reminderMsg}}</text>
+    <text class="reminder-close">x</text>
+  </view>
+
+  <!-- 学员剩余课时卡片 -->
+  <view class="card hours-card">
+    <text class="card-title">学员剩余课时</text>
+    <view>
+      <text class="card-value">{{remainingHours}}</text>
+      <text class="card-unit">节</text>
+    </view>
+  </view>
+
+  <!-- 续课提醒 -->
+  <view class="warning-banner" wx:if="{{remainingHours < 10}}">
+    <text>学员课时不足10节</text>
+    <text class="remind-link" bindtap="remindStudent">提醒学员续课</text>
+  </view>
+
+  <!-- 待确认课程 -->
+  <view class="section">
+    <text class="section-header">待确认课程 ({{pendingSessions.length}})</text>
+    <view wx:if="{{pendingSessions.length === 0}}" class="empty-state">
+      <text>暂无待确认课程</text>
+    </view>
+    <view wx:for="{{pendingSessions}}" wx:key="id" class="session-item pending-item">
+      <view class="session-info">
+        <text class="session-type-tag {{item.type === 'add_hours' ? 'type-add' : 'type-class'}}">{{item.typeText}}</text>
+        <text class="session-time">{{item.displayTime}}</text>
+      </view>
+      <view class="pending-actions">
+        <text class="btn-confirm-sm" data-id="{{item.id}}" bindtap="confirmSession">确认</text>
+        <text class="btn-reject-sm" data-id="{{item.id}}" bindtap="rejectSession">拒绝</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- 已处理课程 -->
+  <view class="section">
+    <text class="section-header">已处理课程</text>
+    <view wx:if="{{processedSessions.length === 0}}" class="empty-state">
+      <text>暂无已处理课程</text>
+    </view>
+    <view wx:for="{{processedSessions}}" wx:key="id" class="session-item {{item.status === 'rejected' ? 'session-rejected' : ''}}">
+      <view class="session-info">
+        <text class="session-type-tag {{item.type === 'add_hours' ? 'type-add' : 'type-class'}}">{{item.typeText}}</text>
+        <text class="session-time">{{item.displayTime}}</text>
+      </view>
+      <text class="{{item.status === 'confirmed' ? 'status-confirmed' : 'status-rejected'}}">{{item.statusText}}</text>
+    </view>
+  </view>
+
+  <!-- 退出登录 -->
+  <button class="btn-danger logout-btn" bindtap="logout">退出登录</button>
+</view>

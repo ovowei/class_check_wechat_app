@@ -1,0 +1,72 @@
+.hours-card {
+  text-align: center;
+  padding: 40rpx 30rpx;
+}
+
+.hours-card .card-title {
+  margin-bottom: 16rpx;
+}
+
+.hours-card .card-value {
+  font-size: 88rpx;
+}
+
+.hours-card .card-unit {
+  font-size: 30rpx;
+  vertical-align: bottom;
+  line-height: 88rpx;
+}
+
+.pending-item {
+  background: #fffbe6;
+}
+
+.pending-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8rpx;
+  flex-shrink: 0;
+}
+
+.btn-confirm-sm {
+  font-size: 24rpx;
+  color: #1aad19;
+  text-decoration: underline;
+}
+
+.btn-reject-sm {
+  font-size: 22rpx;
+  color: #999;
+  text-decoration: underline;
+}
+
+/* 已拒绝状态 */
+.status-rejected {
+  color: #e64340;
+  font-size: 26rpx;
+}
+
+.session-rejected {
+  opacity: 0.6;
+}
+
+/* 类型标签 */
+.session-type-tag {
+  font-size: 22rpx;
+  padding: 4rpx 12rpx;
+  border-radius: 6rpx;
+  margin-right: 12rpx;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.type-class {
+  background: #e6f7ff;
+  color: #1890ff;
+}
+
+.type-add {
+  background: #f6ffed;
+  color: #52c41a;
+}

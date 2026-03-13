@@ -1,0 +1,283 @@
+/* app.wxss - 全局样式 */
+
+page {
+  background-color: #f5f5f5;
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, 'PingFang SC', 'Microsoft YaHei', Arial, sans-serif;
+  font-size: 28rpx;
+  color: #333;
+  box-sizing: border-box;
+}
+
+.container {
+  padding: 30rpx;
+  min-height: 100vh;
+}
+
+/* 卡片组件 */
+.card {
+  background: #fff;
+  border-radius: 16rpx;
+  padding: 30rpx;
+  margin-bottom: 24rpx;
+  box-shadow: 0 2rpx 12rpx rgba(0, 0, 0, 0.08);
+}
+
+.card-title {
+  font-size: 26rpx;
+  color: #888;
+  display: block;
+  margin-bottom: 12rpx;
+}
+
+.card-value {
+  font-size: 72rpx;
+  font-weight: bold;
+  color: #1aad19;
+  display: inline;
+}
+
+.card-unit {
+  font-size: 28rpx;
+  color: #888;
+  margin-left: 8rpx;
+}
+
+/* 按钮 */
+.btn-primary {
+  background: #1aad19;
+  color: #fff;
+  border: none;
+  border-radius: 12rpx;
+  padding: 20rpx 0;
+  font-size: 30rpx;
+  text-align: center;
+}
+
+.btn-primary::after {
+  border: none;
+}
+
+.btn-secondary {
+  background: #f0f0f0;
+  color: #333;
+  border: none;
+  border-radius: 12rpx;
+  padding: 20rpx 0;
+  font-size: 30rpx;
+  text-align: center;
+}
+
+.btn-secondary::after {
+  border: none;
+}
+
+.btn-danger {
+  background: #fff;
+  color: #e64340;
+  border: 2rpx solid #e64340;
+  border-radius: 12rpx;
+  padding: 20rpx 0;
+  font-size: 28rpx;
+  text-align: center;
+  margin-top: 40rpx;
+}
+
+.btn-danger::after {
+  border: none;
+}
+
+.btn-confirm {
+  background: #1aad19;
+  color: #fff;
+  border: none;
+  border-radius: 8rpx;
+  padding: 12rpx 30rpx;
+  font-size: 26rpx;
+  line-height: 1.4;
+}
+
+.btn-confirm::after {
+  border: none;
+}
+
+/* 操作按钮组 */
+.action-buttons {
+  display: flex;
+  gap: 20rpx;
+  margin-bottom: 30rpx;
+}
+
+.action-buttons .btn-primary,
+.action-buttons .btn-secondary {
+  flex: 1;
+}
+
+/* 区域标题 */
+.section {
+  margin-bottom: 30rpx;
+}
+
+.section-header {
+  font-size: 30rpx;
+  font-weight: bold;
+  color: #333;
+  display: block;
+  margin-bottom: 16rpx;
+}
+
+/* 课程记录行 */
+.session-item {
+  background: #fff;
+  border-radius: 12rpx;
+  padding: 24rpx;
+  margin-bottom: 12rpx;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 1rpx 6rpx rgba(0, 0, 0, 0.05);
+}
+
+.session-info {
+  flex: 1;
+}
+
+.session-time {
+  font-size: 28rpx;
+  color: #333;
+}
+
+.session-relative {
+  font-size: 24rpx;
+  color: #aaa;
+  margin-left: 12rpx;
+}
+
+/* 状态标签 */
+.status-pending {
+  color: #ff9900;
+  font-size: 26rpx;
+}
+
+.status-confirmed {
+  color: #1aad19;
+  font-size: 26rpx;
+}
+
+/* 续课提醒条 */
+.warning-banner {
+  background: #fff9e6;
+  border: 2rpx solid #ffd666;
+  border-radius: 12rpx;
+  padding: 20rpx 24rpx;
+  margin-bottom: 24rpx;
+  color: #8a6d0b;
+  font-size: 28rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* 空状态 */
+.empty-state {
+  text-align: center;
+  color: #ccc;
+  padding: 40rpx 0;
+  font-size: 28rpx;
+}
+
+/* 弹窗 */
+.dialog-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 100;
+}
+
+.dialog-content {
+  background: #fff;
+  border-radius: 16rpx;
+  padding: 40rpx;
+  width: 560rpx;
+}
+
+.dialog-title {
+  font-size: 32rpx;
+  font-weight: bold;
+  display: block;
+  text-align: center;
+  margin-bottom: 30rpx;
+}
+
+.dialog-input {
+  border: 2rpx solid #ddd;
+  border-radius: 8rpx;
+  padding: 16rpx 20rpx;
+  font-size: 30rpx;
+  margin-bottom: 30rpx;
+}
+
+.dialog-buttons {
+  display: flex;
+  gap: 20rpx;
+}
+
+.dialog-buttons .btn-primary,
+.dialog-buttons .btn-secondary {
+  flex: 1;
+  margin: 0;
+}
+
+/* 提醒横幅 */
+.reminder-banner {
+  background: #e6f7ff;
+  border: 2rpx solid #91d5ff;
+  border-radius: 12rpx;
+  padding: 20rpx 24rpx;
+  margin-bottom: 24rpx;
+  color: #096dd9;
+  font-size: 28rpx;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.reminder-close {
+  color: #096dd9;
+  font-size: 28rpx;
+  padding-left: 20rpx;
+}
+
+/* 提醒教练/学员按钮 */
+.btn-remind {
+  background: none;
+  color: #576b95;
+  border: 2rpx solid #576b95;
+  border-radius: 12rpx;
+  padding: 16rpx 0;
+  font-size: 26rpx;
+  text-align: center;
+  margin-bottom: 24rpx;
+}
+
+.btn-remind::after {
+  border: none;
+}
+
+/* 续课提醒中的链接 */
+.remind-link {
+  color: #d48806;
+  text-decoration: underline;
+  margin-left: 12rpx;
+  font-weight: bold;
+}
+
+/* 退出按钮 */
+.logout-btn {
+  margin-top: 60rpx;
+}

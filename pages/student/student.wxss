@@ -1,0 +1,71 @@
+.hours-card {
+  text-align: center;
+  padding: 40rpx 30rpx;
+}
+
+.hours-card .card-title {
+  margin-bottom: 16rpx;
+}
+
+.hours-card .card-value {
+  font-size: 88rpx;
+}
+
+.hours-card .card-unit {
+  font-size: 30rpx;
+  vertical-align: bottom;
+  line-height: 88rpx;
+}
+
+/* 类型标签 */
+.session-type-tag {
+  font-size: 22rpx;
+  padding: 4rpx 12rpx;
+  border-radius: 6rpx;
+  margin-right: 12rpx;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.type-class {
+  background: #e6f7ff;
+  color: #1890ff;
+}
+
+.type-add {
+  background: #f6ffed;
+  color: #52c41a;
+}
+
+/* 操作区域 */
+.session-actions {
+  display: flex;
+  align-items: center;
+  gap: 12rpx;
+  flex-shrink: 0;
+}
+
+/* 撤销链接 */
+.btn-cancel {
+  font-size: 22rpx;
+  color: #999;
+  text-decoration: underline;
+  margin-left: 8rpx;
+}
+
+/* 已撤销/已拒绝行 */
+.session-dimmed {
+  opacity: 0.5;
+}
+
+/* 已拒绝状态文字 */
+.status-rejected {
+  color: #e64340;
+  font-size: 26rpx;
+}
+
+/* 已撤销状态文字 */
+.status-cancelled {
+  color: #ccc;
+  font-size: 26rpx;
+}
